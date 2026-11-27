@@ -1,6 +1,6 @@
 import http.server, socketserver, datetime, sys
 
-LOG = r"C:\Users\david\AppData\Local\Temp\opencode\callback_log.txt"
+LOG = r"C:\Users\sorbitol\AppData\Local\Temp\opencode\callback_log.txt"
 
 class H(http.server.BaseHTTPRequestHandler):
     def log_message(self, fmt, *args):

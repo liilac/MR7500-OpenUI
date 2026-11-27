@@ -46,7 +46,7 @@ while the third (the bootloader) turns out to be wide open:
 | Serial (label/FSN) | `REDACTED_FSN` |
 | Fastboot serialno | `REDACTED_SERIAL` |
 | Web server | `httpd/2.7 (Netgear; D86)` |
-| Mgmt IP | `192.168.1.1` (USB-C RNDIS tether; host = `192.168.1.4`) |
+| Mgmt IP | `10.0.1.1` (USB-C RNDIS tether; host = `10.0.1.x`; earlier units/firmware used `192.168.1.1`) |
 | USB (normal) | `VID_0846&PID_68E1` (Netgear, RNDIS-only) |
 | USB (fastboot) | `VID_18D1&PID_D00D` (Google fastboot, `Class_FF&SubClass_42&Prot_03`) |
 | Admin password | (known, user-supplied) |
@@ -58,7 +58,7 @@ US sibling = MR7400 (AT&T). Same Sierra-Wireless-derived "NTG" firmware lineage.
 ## 2. Access surfaces discovered
 
 ### 2.1 AT command console (telnet 5510) â€” unauthenticated
-`telnet 192.168.1.1 5510` gives an AT console (works over the USB tether).
+`telnet 10.0.1.1 5510` gives an AT console (works over the USB tether).
 `ATI` â†’ model/FW/IMEI. This is the primary modem control surface.
 
 ### 2.2 Engineer + CND unlock (Sierra keygen)

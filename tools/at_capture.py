@@ -17,11 +17,11 @@ Note: AT!SECBOOT* and some AT!CUSTOM reads may require an engineer unlock first
 command returns ERROR, that is captured too -- it is itself a finding.
 
 Env:
-  MR7500_HOST   router IP (default 192.168.1.1)
+  MR7500_HOST   router IP (default 10.0.1.1)
 """
 import os, sys, socket, time, argparse, datetime
 
-HOST = os.environ.get("MR7500_HOST", "192.168.1.1")
+HOST = os.environ.get("MR7500_HOST", "10.0.1.1")
 PORT = int(os.environ.get("MR7500_AT_PORT", "5510"))
 CAP_DIR = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "captures"))
 

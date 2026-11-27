@@ -1,6 +1,6 @@
 import socket, sys, time, argparse
 
-HOST = "192.168.1.1"
+HOST = "10.0.1.1"
 
 def scan(ports):
     open_ports = []

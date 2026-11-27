@@ -2,7 +2,7 @@ import sys, socket, time, re
 sys.path.insert(0, r"C:\Users\david\AppData\Local\Temp\opencode")
 import sierrakeygen as sk
 
-HOST = "192.168.1.1"
+HOST = "10.0.1.1"
 PORT = 5510
 GEN = "SDX75"
 

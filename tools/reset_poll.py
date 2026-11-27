@@ -1,5 +1,5 @@
 import socket, time, sys
-HOST = "192.168.1.1"; PORT = 5510
+HOST = "10.0.1.1"; PORT = 5510
 
 def drain(s, t=1.0):
     s.settimeout(t); buf = b""

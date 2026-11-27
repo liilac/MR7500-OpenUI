@@ -1,6 +1,6 @@
 ﻿import urllib.request, urllib.parse, http.cookiejar, json, re, sys
 
-BASE = "http://192.168.1.1"
+BASE = "http://10.0.1.1"
 import os
 PASSWORD = os.environ.get("MR7500_ADMIN_PASSWORD", "")
 cj = http.cookiejar.CookieJar()

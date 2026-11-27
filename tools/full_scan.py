@@ -14,12 +14,12 @@ Usage:
   python tools/full_scan.py --save ../captures/portscan.txt
 
 Env:
-  MR7500_HOST   router IP (default 192.168.1.1)
+  MR7500_HOST   router IP (default 10.0.1.1)
 """
 import os, sys, socket, argparse, struct
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-HOST = os.environ.get("MR7500_HOST", "192.168.1.1")
+HOST = os.environ.get("MR7500_HOST", "10.0.1.1")
 
 
 def parse_ports(spec):

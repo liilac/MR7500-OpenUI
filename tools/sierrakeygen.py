@@ -399,7 +399,7 @@ class SierraGenerator:
 
 
 class connection:
-    def __init__(self, port="", ip="192.168.1.1"):
+    def __init__(self, port="", ip="10.0.1.1"):
         self.serial = None
         self.tn = None
         self.connected = False
@@ -617,8 +617,8 @@ def main(args):
 
     parser.add_argument(
         '-ip',
-        help='ip port for unlock, usually 192.168.1.1 or 192.168.2.1',
-        default="192.168.1.1")
+        help='ip port for unlock, usually 10.0.1.1 or 192.168.2.1',
+        default="10.0.1.1")
 
     parser.add_argument(
         '-unlock', '-u',

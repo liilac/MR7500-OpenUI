@@ -21,14 +21,14 @@ Usage:
 
 Env:
   MR7500_ADMIN_PASSWORD   admin password (never hard-code it)
-  MR7500_HOST             router IP (default 192.168.1.1)
+  MR7500_HOST             router IP (default 10.0.1.1)
   MR7500_CALLBACK         OOB host:port the device can reach (default 192.168.1.4:8000)
 """
 import os, sys, time, argparse, urllib.parse
 # `requests` is only needed for --fire (talking to the device); import it lazily
 # so the dry-run craft path works on any machine.
 
-HOST = os.environ.get("MR7500_HOST", "192.168.1.1")
+HOST = os.environ.get("MR7500_HOST", "10.0.1.1")
 BASE = "http://" + HOST
 CALLBACK = os.environ.get("MR7500_CALLBACK", "192.168.1.4:8000")
 PASSWORD = os.environ.get("MR7500_ADMIN_PASSWORD", "")
